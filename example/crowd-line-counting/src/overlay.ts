@@ -30,8 +30,7 @@ const TRACK_COLOR = "#00ff88";
 
 /** A 2D context backing either an on-screen canvas or an `OffscreenCanvas`. */
 type OverlayContext =
-	| CanvasRenderingContext2D
-	| OffscreenCanvasRenderingContext2D;
+	CanvasRenderingContext2D | OffscreenCanvasRenderingContext2D;
 /** A canvas the overlay can draw onto, on the main thread or in a worker. */
 type OverlayCanvas = HTMLCanvasElement | OffscreenCanvas;
 

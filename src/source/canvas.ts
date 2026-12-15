@@ -9,8 +9,7 @@ import type { CaptureCanvas } from "./types";
  * @internal
  */
 type ScratchCanvas2DContext =
-	| CanvasRenderingContext2D
-	| OffscreenCanvasRenderingContext2D;
+	CanvasRenderingContext2D | OffscreenCanvasRenderingContext2D;
 
 /**
  * An off-screen scratch canvas together with its acquired 2D context.
